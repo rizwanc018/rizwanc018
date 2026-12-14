@@ -17,7 +17,7 @@ I'm a Full-Stack Engineer focused on building practical AI-powered applications 
 
 I enjoy working across the entire engineering lifecycle — from system design and application development to AI integration, evaluation, and deployment.
 
-My current interests include Retrieval-Augmented Generation (RAG), AI agents, developer tooling, and production AI systems.
+My current interests include Retrieval-Augmented Generation (RAG), and AI agents.
 
 ## Featured Projects
 
@@ -38,12 +38,12 @@ An end-to-end AI customer support system for e-commerce, combining knowledge ret
 
 ### AI Coding Agent
 
-A terminal-based AI coding agent exploring how LLMs can interact with development environments through tools and agentic workflows.
+A terminal-based AI coding agent.
 
 - Terminal UI with React and OpenTUI
 - LLM integration using OpenRouter
 - Tool calling and agent architecture
-- AI-powered developer tooling
+- AI-powered developer tool.
 
 **Tech Stack:** TypeScript, React, OpenTUI, OpenRouter
 
