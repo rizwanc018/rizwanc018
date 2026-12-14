@@ -15,9 +15,7 @@
 
 I'm a Full-Stack Engineer focused on building practical AI-powered applications and modern software systems.
 
-I enjoy working across the entire engineering lifecycle — from system design and application development to AI integration, evaluation, and deployment.
-
-My current interests include Retrieval-Augmented Generation (RAG), and AI agents.
+I enjoy working across the entire engineering lifecycle — from system design and application development to Retrieval-Augmented Generation (RAG), AI agents, and deployment.
 
 ## Featured Projects
 
