@@ -38,12 +38,15 @@ An end-to-end AI customer support system for e-commerce, combining knowledge ret
 
 ### AI Coding Agent
 
-A terminal-based AI coding agent.
+An open-source, terminal-based AI coding agent that uses LLMs to inspect, modify, and execute code through a tool-driven agent loop.
 
-- Terminal UI with React and OpenTUI
-- LLM integration using OpenRouter
-- Tool calling and agent architecture
-- AI-powered developer tool.
+- Tool-driven agent architecture with file operations, shell execution, code search, and web fetching
+- Task management and sub-agent delegation
+- Real-time token streaming with an interactive terminal UI
+- Context management and conversation compaction for long-running sessions
+- Approval policies for controlled tool execution
+- Persistent sessions, checkpoints, and recovery workflows
+- Published as an installable npm package
 
 **Tech Stack:** TypeScript, React, OpenTUI, OpenRouter
 
